@@ -1,0 +1,9 @@
+{
+  "appId": "com.khatwa.habits",
+  "appName": "خطوة بخطوة",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#0c0f2a",
+    "adjustMarginsForEdgeToEdge": "auto"
+  }
+}

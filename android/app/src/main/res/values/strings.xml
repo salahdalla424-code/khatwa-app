@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">خطوة بخطوة</string>
+    <string name="title_activity_main">خطوة بخطوة</string>
+    <string name="package_name">com.khatwa.habits</string>
+    <string name="custom_url_scheme">com.khatwa.habits</string>
+</resources>
